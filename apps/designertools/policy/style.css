@@ -5,6 +5,7 @@
   --muted: #55625F;
   --accent: #006A64;
   --line: #D2DCDA;
+  --code-ink: #B54708;
 
   --title: "Google Sans Flex", "Segoe UI", system-ui, sans-serif;
   --body: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
@@ -28,6 +29,7 @@
   --muted: #9EAEAB;
   --accent: #E8C261;
   --line: #36403E;
+  --code-ink: #F09A3E;
   color-scheme: dark;
 }
 
@@ -40,6 +42,7 @@
     --muted: #9EAEAB;
     --accent: #E8C261;
     --line: #36403E;
+    --code-ink: #F09A3E;
     color-scheme: dark;
   }
 }
@@ -89,7 +92,7 @@ footer {
   color: var(--muted);
 }
 
-/* Privacy policy page */
+/* Privacy policy & terms page */
 
 .doc-header {
   display: flex;
@@ -164,7 +167,14 @@ footer {
 .doc code {
   font-family: var(--mono);
   font-size: 0.85em;
+  color: var(--code-ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 0.12em 0.4em;
   overflow-wrap: anywhere;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 .lead {
